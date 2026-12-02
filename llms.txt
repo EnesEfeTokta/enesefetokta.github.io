@@ -14,9 +14,6 @@ in Unity 3D game development and .NET enterprise backend systems.
 - /pages/work.html — Work experience
 - /pages/biography.html — Personal biography
 - /pages/education.html — Educational background
-- /pages/cv.html — Resume/CV
-- /pages/developer-stats.html — GitHub developer statistics
-- /pages/future-plans.html — Career and project roadmap
 - /blog/index.html — Blog index
 
 ## Markdown version of homepage

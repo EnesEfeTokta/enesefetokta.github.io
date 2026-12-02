@@ -94,10 +94,10 @@
 }
 
 .blog-content code {
-    background: rgba(99, 102, 241, 0.1);
+    background: var(--accent-light);
     padding: 2px 8px;
-    border-radius: 4px;
-    font-family: 'Fira Code', 'Courier New', monospace;
+    border-radius: 6px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     font-size: 0.9em;
     color: var(--accent-primary);
 }
@@ -192,8 +192,8 @@
 
 
 .question-box {
-    background: rgba(255, 255, 255, 0.03);
-    border: 1px dashed var(--border-subtle);
+    background: var(--bg-surface);
+    border: 1px dashed var(--border-medium);
     padding: 16px 24px;
     border-radius: var(--radius-md);
     margin: 20px 0;

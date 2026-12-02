@@ -1,4 +1,4 @@
-// Hero Particle Animation — Netflix Red/Black Theme
+// Hero Particle Animation — Subtle Apple Light Theme
 (function () {
     const canvas = document.getElementById('hero-particles');
     if (!canvas) return;
@@ -47,11 +47,11 @@
                 const dy = particles[i].y - particles[j].y;
                 const dist = Math.sqrt(dx * dx + dy * dy);
                 if (dist < CONNECT_DIST) {
-                    const alpha = (1 - dist / CONNECT_DIST) * 0.15;
-                    const isRedLine = particles[i].isRed || particles[j].isRed;
-                    ctx.strokeStyle = isRedLine
-                        ? `rgba(229, 9, 20, ${alpha})`
-                        : `rgba(255, 255, 255, ${alpha})`;
+                    const alpha = (1 - dist / CONNECT_DIST) * 0.12;
+                    const isAccentLine = particles[i].isRed || particles[j].isRed;
+                    ctx.strokeStyle = isAccentLine
+                        ? `rgba(0, 113, 227, ${alpha})`
+                        : `rgba(29, 29, 31, ${alpha * 0.45})`;
                     ctx.lineWidth = 0.5;
                     ctx.beginPath();
                     ctx.moveTo(particles[i].x, particles[i].y);
@@ -87,11 +87,11 @@
             ctx.beginPath();
             ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
             if (p.isRed) {
-                ctx.fillStyle = `rgba(229, 9, 20, ${p.opacity})`;
-                ctx.shadowColor = 'rgba(229, 9, 20, 0.4)';
-                ctx.shadowBlur = 8;
+                ctx.fillStyle = `rgba(0, 113, 227, ${p.opacity * 0.55})`;
+                ctx.shadowColor = 'transparent';
+                ctx.shadowBlur = 0;
             } else {
-                ctx.fillStyle = `rgba(255, 255, 255, ${p.opacity * 0.6})`;
+                ctx.fillStyle = `rgba(29, 29, 31, ${p.opacity * 0.25})`;
                 ctx.shadowColor = 'transparent';
                 ctx.shadowBlur = 0;
             }

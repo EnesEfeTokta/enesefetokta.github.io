@@ -1,7 +1,7 @@
 /**
  * Cloudflare Worker — Agent-Ready Header Injection & Content Negotiation
  *
- * This worker intercepts all requests to enesefetokta.shop and:
+ * This worker intercepts all requests to enesefetokta.com and:
  *
  * 1. Injects RFC 8288 `Link` headers on every HTML response for agent discovery
  * 2. Handles `Accept: text/markdown` content negotiation — returns /index.md
@@ -12,13 +12,13 @@
  *    with correct Content-Type headers
  *
  * Deploy via Cloudflare Dashboard → Workers & Pages → Create Worker
- * Then add a Route: *enesefetokta.shop/* → this worker
+ * Then add a Route: *enesefetokta.com/* → this worker
  *
  * Or deploy with Wrangler CLI:
  *   cd cloudflare-worker && npx wrangler deploy
  */
 
-const ORIGIN = 'https://enesefetokta.shop';
+const ORIGIN = 'https://enesefetokta.com';
 
 /**
  * RFC 8288 Link header value — advertises agent-readable resources.

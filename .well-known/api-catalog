@@ -1,56 +1,56 @@
 {
   "linkset": [
     {
-      "anchor": "https://enesefetokta.shop/",
+      "anchor": "https://enesefetokta.com/",
       "service-desc": [
         {
-          "href": "https://enesefetokta.shop/.well-known/agent-skills/index.json",
+          "href": "https://enesefetokta.com/.well-known/agent-skills/index.json",
           "type": "application/json"
         }
       ],
       "service-doc": [
         {
-          "href": "https://enesefetokta.shop/index.md",
+          "href": "https://enesefetokta.com/index.md",
           "type": "text/markdown"
         },
         {
-          "href": "https://enesefetokta.shop/pages/projects.html",
+          "href": "https://enesefetokta.com/pages/projects.html",
           "type": "text/html"
         }
       ],
       "describedby": [
         {
-          "href": "https://enesefetokta.shop/.well-known/mcp/server-card.json",
+          "href": "https://enesefetokta.com/.well-known/mcp/server-card.json",
           "type": "application/json"
         }
       ],
       "status": [
         {
-          "href": "https://enesefetokta.shop/",
+          "href": "https://enesefetokta.com/",
           "type": "text/html"
         }
       ]
     },
     {
-      "anchor": "https://enesefetokta.shop/sitemap.xml",
+      "anchor": "https://enesefetokta.com/sitemap.xml",
       "service-desc": [
         {
-          "href": "https://enesefetokta.shop/sitemap.xml",
+          "href": "https://enesefetokta.com/sitemap.xml",
           "type": "application/xml"
         }
       ]
     },
     {
-      "anchor": "https://enesefetokta.shop/.well-known/mcp/server-card.json",
+      "anchor": "https://enesefetokta.com/.well-known/mcp/server-card.json",
       "service-desc": [
         {
-          "href": "https://enesefetokta.shop/.well-known/mcp/server-card.json",
+          "href": "https://enesefetokta.com/.well-known/mcp/server-card.json",
           "type": "application/json"
         }
       ],
       "service-doc": [
         {
-          "href": "https://enesefetokta.shop/.well-known/agent-skills/portfolio-info/SKILL.md",
+          "href": "https://enesefetokta.com/.well-known/agent-skills/portfolio-info/SKILL.md",
           "type": "text/markdown"
         }
       ]

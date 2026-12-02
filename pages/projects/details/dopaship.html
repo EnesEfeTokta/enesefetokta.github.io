@@ -7,7 +7,7 @@
     <!-- Favicon -->
     <link href="../../../assets/images/profile/my_profile.png" rel="icon" type="image/png" />
     <link href="../../../assets/images/profile/my_profile.png" rel="apple-touch-icon" />
-    <title>DopaShip: Fake Shop - Realistic Shopping Simulation Game | Enes Efe Tokta</title>
+    <title>DopaShip: Fake Shop Simulator - Shopping Simulation | Enes Efe Tokta</title>
     <!-- Stylesheets -->
     <link href="../../../assets/css/styles.css" rel="stylesheet" />
     <link href="https://fonts.googleapis.com" rel="preconnect" />
@@ -17,15 +17,15 @@
     <meta content="DopaShip: Fake Shop is a realistic shopping simulation game that lets you satisfy retail therapy cravings with zero real-world cost or financial risk." name="description" />
     <meta content="DopaShip, Fake Shop, Shopping Simulation, Dopamine Game, Android Shopping Game, Enes Efe Tokta" name="keywords" />
     <meta content="Enes Efe Tokta" name="author" />
-    <link href="https://enesefetokta.shop/pages/projects/details/dopaship.html" rel="canonical" />
+    <link href="https://enesefetokta.com/pages/projects/details/dopaship.html" rel="canonical" />
     
     <!-- Open Graph -->
     <meta content="website" property="og:type" />
-    <meta content="https://enesefetokta.shop/pages/projects/details/dopaship.html" property="og:url" />
+    <meta content="https://enesefetokta.com/pages/projects/details/dopaship.html" property="og:url" />
     <meta content="DopaShip: Fake Shop - Experience Shopping Without Spending" property="og:title" />
     <meta content="Simulate payments, track mock deliveries, and chat with automated customer support. The ultimate dopamine-rich shopping game." property="og:description" />
     <meta content="en_US" property="og:locale" />
-    <meta content="https://enesefetokta.shop/assets/images/profile/my_profile.png" property="og:image" />
+    <meta content="https://enesefetokta.com/assets/images/profile/my_profile.png" property="og:image" />
 </head>
 
 <body class="nfx-body dopa-light-body">
@@ -37,12 +37,9 @@
                 <li><a href="../../../index.html#about">About</a></li>
                 <li><a href="../../../pages/work.html">Work</a></li>
                 <li><a href="../../../pages/projects.html">Projects</a></li>
-                <li><a href="../../../pages/developer-stats.html">Stats</a></li>
                 <li><a href="../../../blog/index.html">Blog</a></li>
                 <li><a href="../../../pages/biography.html">Biography</a></li>
                 <li><a href="../../../pages/education.html">Education</a></li>
-                <li><a href="../../../pages/cv.html">Resume</a></li>
-                <li><a href="../../../pages/future-plans.html">Future Plans</a></li>
                 <li><a class="nav-cta dopa-nav-cta" href="../../../index.html#contact">Contact</a></li>
             </ul>
             <button aria-label="Toggle menu" class="mobile-menu-btn dopa-menu-btn" id="mobile-btn">
@@ -131,12 +128,6 @@
             box-shadow: 0 12px 30px rgba(255, 80, 0, 0.3);
             font-size: 3rem;
             color: white;
-            animation: bounce 3s infinite alternate;
-        }
-
-        @keyframes bounce {
-            0% { transform: translateY(0); }
-            100% { transform: translateY(-10px); }
         }
 
         .dopa-badge-row {
@@ -593,13 +584,13 @@
 
         /* Footer Light adaptation */
         .dopa-footer {
-            background: #09090b !important; /* Keep footer dark for site consistency */
-            color: #a1a1aa !important;
-            border-top: 1px solid rgba(255, 255, 255, 0.05) !important;
+            background: var(--bg-body) !important;
+            color: var(--text-secondary) !important;
+            border-top: 1px solid var(--border) !important;
         }
 
         .dopa-footer a {
-            color: #a1a1aa !important;
+            color: var(--text-secondary) !important;
         }
 
         .dopa-footer a:hover {
@@ -620,25 +611,22 @@
     <header class="hero-dopa">
         <div class="container" style="max-width: 900px;">
             <div class="dopa-badge-row">
-                <div class="dopa-badge"><i class="fab fa-android"></i> Android Game</div>
-                <div class="dopa-badge"><i class="fas fa-shopping-bag"></i> Simulation</div>
-                <div class="dopa-badge"><i class="fas fa-laugh-beam"></i> Stress-Free Retail Therapy</div>
+                <div class="dopa-badge"><i class="fab fa-react"></i> React Native Expo</div>
+                <div class="dopa-badge"><i class="fas fa-database"></i> Supabase</div>
+                <div class="dopa-badge"><i class="fas fa-shopping-bag"></i> Virtual Currency Only</div>
             </div>
             <div class="dopa-logo-container">
                 <i class="fas fa-shopping-bag"></i>
             </div>
-            <h1 style="font-family: 'Syne', sans-serif; font-size: clamp(2.8rem, 8vw, 4.5rem); font-weight: 800; margin-bottom: 24px; color: var(--dopa-light-text); line-height: 1.1; letter-spacing: -0.02em;">
-                DopaShip: Fake Shop
+            <h1 style="font-size: clamp(2.6rem, 7vw, 4.2rem); font-weight: 700; margin-bottom: 24px; color: var(--dopa-light-text); line-height: 1.1; letter-spacing: -0.03em;">
+                DopaShip: Fake Shop Simulator
             </h1>
-            <p style="font-size: 1.25rem; color: var(--dopa-light-muted); line-height: 1.6; margin-bottom: 40px; font-weight: 500; max-width: 750px; margin-left: auto; margin-right: auto;">
-                Experience the ultimate shopping rush without any credit card bills. Build your cart, track fake shipping, make mock payments, and chat with AI customer service in a completely risk-free simulator!
+            <p style="font-size: 1.2rem; color: var(--dopa-light-muted); line-height: 1.6; margin-bottom: 40px; font-weight: 500; max-width: 750px; margin-left: auto; margin-right: auto;">
+                A realistic shopping simulation game inspired by Amazon, AliExpress, and Temu—built with React Native Expo and Supabase. Shop with 100% virtual currency, track mock deliveries, and chat with support with zero real-world spending or physical shipping.
             </p>
             <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
                 <a class="dopa-btn-primary" href="#">
                     <i class="fab fa-google-play"></i> Get on Google Play (Coming Soon)
-                </a>
-                <a class="dopa-btn-secondary" href="dopaship-privacy.html">
-                    <i class="fas fa-shield-alt"></i> Privacy Policy
                 </a>
             </div>
 
@@ -840,14 +828,10 @@
                 <p class="footer-copyright">© 2026 Enes Efe Tokta. Built with modern web technologies.</p>
                 <div class="footer-links">
                     <a href="../../../pages/biography.html">Biography</a>
-                    <a href="../../../pages/developer-stats.html">Stats</a>
-                    <a href="../../../pages/future-plans.html">Future Plans</a>
                     <a href="../../../blog/index.html">Blog</a>
                     <a href="../../../pages/projects.html">Projects</a>
                     <a href="../../../pages/education.html">Education</a>
-                    <a href="../../../pages/cv.html">Resume</a>
                     <a href="../../../index.html#contact">Contact</a>
-                    <a href="dopaship-privacy.html" style="color: var(--orange-primary); font-weight: 700;">Privacy Policy</a>
                 </div>
             </div>
         </div>

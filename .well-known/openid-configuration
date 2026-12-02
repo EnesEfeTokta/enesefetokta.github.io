@@ -1,9 +1,9 @@
 {
-  "issuer": "https://enesefetokta.shop",
-  "authorization_endpoint": "https://enesefetokta.shop/oauth/authorize",
-  "token_endpoint": "https://enesefetokta.shop/oauth/token",
-  "userinfo_endpoint": "https://enesefetokta.shop/oauth/userinfo",
-  "jwks_uri": "https://enesefetokta.shop/.well-known/jwks.json",
+  "issuer": "https://enesefetokta.com",
+  "authorization_endpoint": "https://enesefetokta.com/oauth/authorize",
+  "token_endpoint": "https://enesefetokta.com/oauth/token",
+  "userinfo_endpoint": "https://enesefetokta.com/oauth/userinfo",
+  "jwks_uri": "https://enesefetokta.com/.well-known/jwks.json",
   "response_types_supported": ["code"],
   "subject_types_supported": ["public"],
   "id_token_signing_alg_values_supported": ["RS256"],
@@ -11,6 +11,6 @@
   "grant_types_supported": ["authorization_code", "client_credentials"],
   "token_endpoint_auth_methods_supported": ["client_secret_basic", "client_secret_post"],
   "claims_supported": ["sub", "name", "email"],
-  "service_documentation": "https://enesefetokta.shop/index.md",
+  "service_documentation": "https://enesefetokta.com/index.md",
   "code_challenge_methods_supported": ["S256"]
 }

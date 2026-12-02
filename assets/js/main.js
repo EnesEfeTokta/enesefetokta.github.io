@@ -75,12 +75,12 @@ document.addEventListener('DOMContentLoaded', function () {
     const handleNavScroll = () => {
         if (!navbar) return;
         if (window.scrollY > 50) {
-            navbar.style.background = 'rgba(0, 0, 0, 0.95)';
-            navbar.style.borderBottomColor = 'rgba(255, 255, 255, 0.08)';
-            navbar.style.boxShadow = '0 2px 16px rgba(0, 0, 0, 0.3)';
+            navbar.style.background = 'rgba(255, 255, 255, 0.88)';
+            navbar.style.borderBottomColor = 'rgba(0, 0, 0, 0.1)';
+            navbar.style.boxShadow = '0 1px 12px rgba(0, 0, 0, 0.04)';
         } else {
-            navbar.style.background = 'rgba(0, 0, 0, 0.85)';
-            navbar.style.borderBottomColor = 'rgba(255, 255, 255, 0.06)';
+            navbar.style.background = 'rgba(255, 255, 255, 0.78)';
+            navbar.style.borderBottomColor = 'rgba(0, 0, 0, 0.08)';
             navbar.style.boxShadow = 'none';
         }
     };
@@ -111,10 +111,10 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }, { rootMargin: '0px 0px -40px 0px', threshold: 0.08 });
 
-    document.querySelectorAll('.info-card, .skill-group').forEach((el, i) => {
+    document.querySelectorAll('.info-card, .skill-group').forEach((el) => {
         el.style.opacity = '0';
-        el.style.transform = 'translateY(20px)';
-        el.style.transition = `opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1) ${(i % 4) * 0.07}s, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1) ${(i % 4) * 0.07}s`;
+        el.style.transform = 'translateY(8px)';
+        el.style.transition = 'opacity 0.35s cubic-bezier(0.25, 0.1, 0.25, 1), transform 0.35s cubic-bezier(0.25, 0.1, 0.25, 1)';
         legacyObserver.observe(el);
     });
 
@@ -165,12 +165,11 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     // ==============================
-    // MARQUEE POPULATION (Projects)
+    // FEATURED PROJECTS GRID
     // ==============================
     const marqueeRow1 = document.getElementById('marquee-row-1');
-    const marqueeRow2 = document.getElementById('marquee-row-2');
 
-    if (marqueeRow1 && marqueeRow2 && typeof projectsData !== 'undefined') {
+    if (marqueeRow1 && typeof projectsData !== 'undefined') {
         const buildCard = (project) => {
             const linkPath = project.link.startsWith('http') ? project.link : `pages/${project.link}`;
             const githubLink = project.github || `https://github.com/EnesEfeTokta/${project.id}`;
@@ -193,12 +192,10 @@ document.addEventListener('DOMContentLoaded', function () {
             `;
         };
 
-        const row1Data = [...projectsData];
-        const row2Data = [...projectsData].reverse();
-        const cards1 = row1Data.map(buildCard).join('');
-        const cards2 = row2Data.map(buildCard).join('');
-
-        marqueeRow1.innerHTML = cards1 + cards1 + cards1 + cards1;
-        marqueeRow2.innerHTML = cards2 + cards2 + cards2 + cards2;
+        const featuredIds = ["vidsync", "fintrack-api", "fertile-notify", "dopaship", "queer-iq", "atlas"];
+        const featured = featuredIds
+            .map(id => projectsData.find(p => p.id === id))
+            .filter(Boolean);
+        marqueeRow1.innerHTML = featured.map(buildCard).join('');
     }
 });

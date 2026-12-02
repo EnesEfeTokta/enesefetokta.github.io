@@ -87,11 +87,20 @@ const projectsData = [
     },
     {
         id: "dopaship",
-        title: "DopaShip: Fake Shop",
-        description: "A realistic shopping simulation game designed to satisfy retail therapy cravings and explore dopamine loops with zero real-world cost. Features fake products, delivery tracking, mock payments, and a simulated customer service chatbot.",
-        tags: ["React Native", "Android Game", "Simulation"],
+        title: "DopaShip: Fake Shop Simulator",
+        description: "A realistic shopping simulation game inspired by Amazon, AliExpress, and Temu. Built with React Native Expo and Supabase using 100% virtual currency—zero real spending and no real products shipped.",
+        tags: ["React Native", "Expo", "Supabase", "Simulation"],
         icon: "fas fa-shopping-bag",
         link: "projects/details/dopaship.html",
+        category: "web"
+    },
+    {
+        id: "queer-iq",
+        title: "QueerIQ: Trivia for LGBTQIA+",
+        description: "A gamified trivia app on Queer History, Culture, and Sociology for LGBTQIA+ individuals. Includes an Academy reading section, couple VS voting (e.g., TK & Carlos vs Alec & Magnus), curated film/series picks, and a story reader.",
+        tags: ["Trivia", "Gamification", "Academy", "LGBTQIA+"],
+        icon: "fas fa-rainbow",
+        link: "projects/details/queer-iq.html",
         category: "web"
     }
 ];

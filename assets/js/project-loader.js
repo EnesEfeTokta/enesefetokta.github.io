@@ -61,19 +61,19 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Accent line color per category
         const accentColors = {
-            dotnet: 'rgba(106,159,216,0.6)',
-            unity:  'rgba(200,128,90,0.6)',
-            web:    'rgba(91,176,138,0.6)',
+            dotnet: 'rgba(0, 113, 227, 0.5)',
+            unity:  'rgba(191, 72, 0, 0.5)',
+            web:    'rgba(36, 138, 61, 0.5)',
         };
-        const accent = accentColors[project.category] || '#e50914';
+        const accent = accentColors[project.category] || '#0071e3';
 
         // Icon bg/color per category
         const iconStyles = {
-            dotnet: { bg: 'rgba(74,106,154,0.15)', color: '#6a9fd8' },
-            unity:  { bg: 'rgba(155,94,62,0.15)',  color: '#c8805a' },
-            web:    { bg: 'rgba(61,122,94,0.15)',   color: '#5bb08a' },
+            dotnet: { bg: 'rgba(0, 113, 227, 0.08)', color: '#0071e3' },
+            unity:  { bg: 'rgba(191, 72, 0, 0.08)',  color: '#bf4800' },
+            web:    { bg: 'rgba(36, 138, 61, 0.08)',  color: '#248a3d' },
         };
-        const icon = iconStyles[project.category] || { bg: 'rgba(229,9,20,0.1)', color: '#e50914' };
+        const icon = iconStyles[project.category] || { bg: 'rgba(0, 113, 227, 0.08)', color: '#0071e3' };
 
         const tagsHtml = project.tags
             .map(tag => `<span class="project-tag">${tag}</span>`)

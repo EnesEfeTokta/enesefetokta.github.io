@@ -5,12 +5,12 @@
     "description": "Portfolio website of Enes Efe Tokta — Unity & .NET Developer. Provides structured access to portfolio data including projects, blog posts, CV, and contact information.",
     "contact": {
       "email": "enesefetokta009@gmail.com",
-      "url": "https://enesefetokta.shop/"
+      "url": "https://enesefetokta.com/"
     }
   },
   "transport": {
     "type": "http",
-    "endpoint": "https://enesefetokta.shop/mcp"
+    "endpoint": "https://enesefetokta.com/mcp"
   },
   "capabilities": {
     "tools": [
@@ -61,20 +61,14 @@
       {
         "name": "portfolio_markdown",
         "description": "Full portfolio content as Markdown",
-        "uri": "https://enesefetokta.shop/index.md",
+        "uri": "https://enesefetokta.com/index.md",
         "mimeType": "text/markdown"
       },
       {
         "name": "sitemap",
         "description": "XML sitemap of all portfolio pages",
-        "uri": "https://enesefetokta.shop/sitemap.xml",
+        "uri": "https://enesefetokta.com/sitemap.xml",
         "mimeType": "application/xml"
-      },
-      {
-        "name": "cv",
-        "description": "Curriculum Vitae / Resume page",
-        "uri": "https://enesefetokta.shop/pages/cv.html",
-        "mimeType": "text/html"
       }
     ],
     "prompts": []

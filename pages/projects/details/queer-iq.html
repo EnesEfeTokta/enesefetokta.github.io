@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <link href="../../../assets/images/profile/my_profile.png" rel="icon" type="image/png" />
+  <link href="../../../assets/images/profile/my_profile.png" rel="apple-touch-icon" />
+  <title>QueerIQ: Trivia for LGBTQIA+ | Enes Efe Tokta</title>
+  <link href="../../../assets/css/styles.css?v=2.0" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+  <meta content="QueerIQ: Trivia for LGBTQIA+ is a gamified trivia, Academy, couple VS voting, film/series guide, and story reading app on Queer History, Culture, and Sociology." name="description" />
+  <meta content="QueerIQ, LGBTQIA+, Queer History, Queer Culture, Trivia App, Enes Efe Tokta" name="keywords" />
+  <meta content="Enes Efe Tokta" name="author" />
+  <link href="https://enesefetokta.com/pages/projects/details/queer-iq.html" rel="canonical" />
+  <style>
+    .qiq-hero {
+      padding: calc(var(--nav-h) + 72px) 0 64px;
+      background: var(--bg-body);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .qiq-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-primary);
+      background: var(--accent-light);
+      border: 1px solid rgba(0, 113, 227, 0.2);
+      padding: 5px 14px;
+      border-radius: var(--r-pill);
+      margin-bottom: 20px;
+    }
+
+    .qiq-hero h1 {
+      font-size: clamp(2.4rem, 5vw, 3.6rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: var(--text-main);
+      margin-bottom: 16px;
+    }
+
+    .qiq-lead {
+      font-size: 1.125rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+      max-width: 680px;
+      margin-bottom: 28px;
+    }
+
+    .qiq-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .qiq-badge {
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--text-main);
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      padding: 5px 14px;
+      border-radius: var(--r-pill);
+    }
+
+    .qiq-section {
+      padding: 72px 0;
+    }
+
+    .qiq-section-alt {
+      padding: 72px 0;
+      background: var(--bg-surface);
+    }
+
+    .qiq-section-title {
+      font-size: 1.85rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 10px;
+    }
+
+    .qiq-section-sub {
+      color: var(--text-secondary);
+      font-size: 1rem;
+      margin-bottom: 36px;
+      max-width: 620px;
+    }
+
+    .qiq-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .qiq-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--r-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .qiq-card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--accent-light);
+      color: var(--accent-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      margin-bottom: 16px;
+    }
+
+    .qiq-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+      color: var(--text-main);
+    }
+
+    .qiq-card p {
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    .qiq-vs-box {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--r-xl);
+      padding: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .qiq-vs-pair {
+      font-weight: 600;
+      font-size: 1.05rem;
+      color: var(--text-main);
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      padding: 12px 20px;
+      border-radius: var(--r-md);
+    }
+
+    .qiq-vs-pill {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--accent-primary);
+      background: var(--accent-light);
+      padding: 6px 14px;
+      border-radius: var(--r-pill);
+    }
+  </style>
+</head>
+
+<body class="nfx-body">
+  <nav class="navbar nfx-navbar" id="navbar">
+    <div class="container">
+      <a class="logo" href="../../../index.html">Enes Efe Tokta</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../../../index.html#about">About</a></li>
+        <li><a href="../../../pages/work.html">Work</a></li>
+        <li><a href="../../../pages/projects.html">Projects</a></li>
+        <li><a href="../../../blog/index.html">Blog</a></li>
+        <li><a href="../../../pages/biography.html">Biography</a></li>
+        <li><a href="../../../pages/education.html">Education</a></li>
+        <li><a class="nav-cta nfx-nav-cta" href="../../../index.html#contact">Contact</a></li>
+      </ul>
+      <button aria-label="Toggle menu" class="mobile-menu-btn" id="mobile-btn">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <header class="qiq-hero">
+    <div class="container">
+      <a href="../../../pages/projects.html" style="display:inline-flex;align-items:center;gap:8px;color:var(--accent-primary);font-weight:500;font-size:0.9rem;margin-bottom:24px;">
+        <i class="fas fa-arrow-left"></i> Back to Projects
+      </a>
+      <div>
+        <span class="qiq-eyebrow"><i class="fas fa-rainbow"></i> Community &amp; Culture App</span>
+      </div>
+      <h1>QueerIQ: Trivia for LGBTQIA+</h1>
+      <p class="qiq-lead">
+        A gamified trivia and cultural discovery application built for LGBTQIA+ individuals—combining Queer History,
+        Culture, and Sociology quizzes with an Academy reading hub, iconic couple VS voting, film &amp; series
+        recommendations, and a dedicated story reader.
+      </p>
+      <div class="qiq-badges">
+        <span class="qiq-badge">Queer History &amp; Sociology</span>
+        <span class="qiq-badge">Gamified Trivia</span>
+        <span class="qiq-badge">Academy Articles</span>
+        <span class="qiq-badge">Couple VS Voting</span>
+        <span class="qiq-badge">Story Reader</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="qiq-section-alt">
+    <div class="container">
+      <h2 class="qiq-section-title">Core Modules</h2>
+      <p class="qiq-section-sub">Designed to blend playful learning with meaningful queer culture, media, and storytelling.</p>
+      <div class="qiq-grid">
+        <div class="qiq-card">
+          <div class="qiq-card-icon"><i class="fas fa-question-circle"></i></div>
+          <h3>Gamified Queer Trivia</h3>
+          <p>Interactive Q&amp;A rounds covering Queer History, Culture, and Sociology—turning foundational knowledge into an engaging game experience.</p>
+        </div>
+        <div class="qiq-card">
+          <div class="qiq-card-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h3>Academy Reading Hub</h3>
+          <p>A dedicated Academy section featuring accessible, informative articles on key topics and milestones every queer individual should know.</p>
+        </div>
+        <div class="qiq-card">
+          <div class="qiq-card-icon"><i class="fas fa-heart"></i></div>
+          <h3>Couple VS Voting</h3>
+          <p>Community head-to-head matchups between iconic LGBTQIA+ couples from film and television, such as TK &amp; Carlos vs Alec &amp; Magnus.</p>
+        </div>
+        <div class="qiq-card">
+          <div class="qiq-card-icon"><i class="fas fa-film"></i></div>
+          <h3>Film &amp; Series Picks</h3>
+          <p>Curated recommendations of essential LGBTQIA+ movies and TV series to watch and explore.</p>
+        </div>
+        <div class="qiq-card">
+          <div class="qiq-card-icon"><i class="fas fa-book-open"></i></div>
+          <h3>Story Reading Page</h3>
+          <p>A calm, focused reading space for queer stories and narratives directly inside the application.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="qiq-section">
+    <div class="container">
+      <h2 class="qiq-section-title">Couple VS Arena</h2>
+      <p class="qiq-section-sub">Users vote on their favorite on-screen LGBTQIA+ couples in head-to-head community polls.</p>
+      <div class="qiq-vs-box">
+        <div class="qiq-vs-pair">TK &amp; Carlos</div>
+        <span class="qiq-vs-pill">VS</span>
+        <div class="qiq-vs-pair">Alec &amp; Magnus</div>
+        <p style="flex:1;min-width:240px;color:var(--text-secondary);font-size:0.95rem;margin:0;">
+          Interactive matchups celebrate beloved queer representation in series and cinema while keeping the community engaged.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer nfx-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <span class="footer-logo">Enes Efe Tokta</span>
+          <p class="footer-tagline">
+            Software Developer · .NET &amp; Unity · Based in Turkey.<br />
+            Open to remote opportunities worldwide.
+          </p>
+        </div>
+        <div class="footer-social">
+          <a aria-label="GitHub" href="https://github.com/EnesEfeTokta" target="_blank"><i class="fab fa-github"></i></a>
+          <a aria-label="LinkedIn" href="https://www.linkedin.com/in/enes-efe-tokta-6567151b5/" target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a aria-label="Medium" href="https://medium.com/@EnesEfeTokta" target="_blank"><i class="fab fa-medium"></i></a>
+          <a aria-label="X / Twitter" href="https://x.com/EnesEfeTokta" target="_blank"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">© 2026 Enes Efe Tokta. Built with modern web technologies.</p>
+        <div class="footer-links">
+          <a href="../../../pages/biography.html">Biography</a>
+          <a href="../../../blog/index.html">Blog</a>
+          <a href="../../../pages/projects.html">Projects</a>
+          <a href="../../../pages/education.html">Education</a>
+          <a href="../../../index.html#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../../../assets/js/main.js"></script>
+</body>
+
+</html>

@@ -4,10 +4,10 @@ compatibility_date = "2024-01-01"
 
 # Route for www subdomain
 [[routes]]
-pattern = "*www.enesefetokta.shop/*"
-zone_name = "enesefetokta.shop"
+pattern = "*www.enesefetokta.com/*"
+zone_name = "enesefetokta.com"
 
 # Route for apex domain
 [[routes]]
-pattern = "*enesefetokta.shop/*"
-zone_name = "enesefetokta.shop"
+pattern = "*enesefetokta.com/*"
+zone_name = "enesefetokta.com"

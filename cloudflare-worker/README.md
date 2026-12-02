@@ -15,8 +15,8 @@ This worker adds capabilities GitHub Pages cannot do natively:
 3. Replace the default script with the contents of `worker.js`
 4. Click **Deploy**
 5. Go to **Settings → Triggers → Add Route**:
-   - Route 1: `*www.enesefetokta.shop/*` → Zone: `enesefetokta.shop`
-   - Route 2: `*enesefetokta.shop/*` → Zone: `enesefetokta.shop`
+   - Route 1: `*www.enesefetokta.com/*` → Zone: `enesefetokta.com`
+   - Route 2: `*enesefetokta.com/*` → Zone: `enesefetokta.com`
 6. Click **Save**
 
 Done — all requests to your domain now go through the worker.
@@ -68,28 +68,28 @@ After deploying, check the response headers:
 
 ```bash
 # Check Link headers
-curl -sI https://www.enesefetokta.shop/ | grep -i link
+curl -sI https://www.enesefetokta.com/ | grep -i link
 
 # Check markdown content negotiation
-curl -sI https://www.enesefetokta.shop/ -H "Accept: text/markdown" | grep -i content-type
+curl -sI https://www.enesefetokta.com/ -H "Accept: text/markdown" | grep -i content-type
 
 # Check API catalog Content-Type
-curl -sI https://www.enesefetokta.shop/.well-known/api-catalog | grep -i content-type
+curl -sI https://www.enesefetokta.com/.well-known/api-catalog | grep -i content-type
 
 # Check OIDC discovery
-curl -s https://www.enesefetokta.shop/.well-known/openid-configuration | head
+curl -s https://www.enesefetokta.com/.well-known/openid-configuration | head
 
 # Check OAuth Protected Resource
-curl -s https://www.enesefetokta.shop/.well-known/oauth-protected-resource | head
+curl -s https://www.enesefetokta.com/.well-known/oauth-protected-resource | head
 
 # Check MCP Server Card
-curl -s https://www.enesefetokta.shop/.well-known/mcp/server-card.json | head
+curl -s https://www.enesefetokta.com/.well-known/mcp/server-card.json | head
 
 # Check Agent Skills
-curl -s https://www.enesefetokta.shop/.well-known/agent-skills/index.json | head
+curl -s https://www.enesefetokta.com/.well-known/agent-skills/index.json | head
 
 # Run the full scan
 curl -s -X POST https://isitagentready.com/api/scan \
   -H "Content-Type: application/json" \
-  -d '{"url": "https://enesefetokta.shop"}' | jq
+  -d '{"url": "https://enesefetokta.com"}' | jq
 ```

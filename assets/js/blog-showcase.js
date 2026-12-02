@@ -78,7 +78,7 @@ function renderBlogCarousel() {
     const track = document.getElementById('blog-carousel');
     if (!track) return;
 
-    const cards = blogPosts.map(post => `
+    const cards = blogPosts.slice(0, 3).map(post => `
         <a href="${post.link}" class="blog-carousel-card">
             <div class="blog-card-header-section">
                 <i class="fas ${post.icon} blog-card-icon"></i>
@@ -99,8 +99,7 @@ function renderBlogCarousel() {
         </a>
     `).join('');
 
-    // Duplicate content for seamless infinite scroll
-    track.innerHTML = cards + cards;
+    track.innerHTML = cards;
 }
 
 // Initialize on page load

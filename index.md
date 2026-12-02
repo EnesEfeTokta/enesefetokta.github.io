@@ -12,7 +12,7 @@
 | Platform | Link |
 |----------|------|
 | Email (primary) | enesefetokta009@gmail.com |
-| Email (domain) | hi@enesefetokta.shop |
+| Email (domain) | enesefetokta009@gmail.com |
 | GitHub | https://github.com/EnesEfeTokta |
 | LinkedIn | https://www.linkedin.com/in/enes-efe-tokta-6567151b5/ |
 | Medium | https://medium.com/@EnesEfeTokta |
@@ -56,7 +56,7 @@ React, WPF, HTML/CSS, Vite, Tailwind CSS
 
 ## Featured Projects
 
-Full project list: https://enesefetokta.shop/pages/projects.html
+Full project list: https://enesefetokta.com/pages/projects.html
 
 Projects span Unity multiplayer games, ASP.NET Core microservices, notification systems,
 real-time apps with SignalR, and developer tooling. See the projects page for details with
@@ -67,7 +67,7 @@ source code links on GitHub.
 ## Blog
 
 Latest articles on Medium: https://medium.com/@EnesEfeTokta  
-Blog index: https://enesefetokta.shop/blog/index.html
+Blog index: https://enesefetokta.com/blog/index.html
 
 Topics include Unity game development, .NET backend architecture, DevOps, and software engineering
 best practices.
@@ -78,15 +78,12 @@ best practices.
 
 | Page | URL |
 |------|-----|
-| Home | https://enesefetokta.shop/ |
-| Projects | https://enesefetokta.shop/pages/projects.html |
-| Work Experience | https://enesefetokta.shop/pages/work.html |
-| Biography | https://enesefetokta.shop/pages/biography.html |
-| Education | https://enesefetokta.shop/pages/education.html |
-| Resume/CV | https://enesefetokta.shop/pages/cv.html |
-| Developer Stats | https://enesefetokta.shop/pages/developer-stats.html |
-| Future Plans | https://enesefetokta.shop/pages/future-plans.html |
-| Blog | https://enesefetokta.shop/blog/index.html |
+| Home | https://enesefetokta.com/ |
+| Projects | https://enesefetokta.com/pages/projects.html |
+| Work Experience | https://enesefetokta.com/pages/work.html |
+| Biography | https://enesefetokta.com/pages/biography.html |
+| Education | https://enesefetokta.com/pages/education.html |
+| Blog | https://enesefetokta.com/blog/index.html |
 
 ---
 
@@ -94,15 +91,15 @@ best practices.
 
 | Resource | URL | Format |
 |----------|-----|--------|
-| Sitemap | https://enesefetokta.shop/sitemap.xml | application/xml |
-| API Catalog | https://enesefetokta.shop/.well-known/api-catalog | application/linkset+json |
-| MCP Server Card | https://enesefetokta.shop/.well-known/mcp/server-card.json | application/json |
-| Agent Skills | https://enesefetokta.shop/.well-known/agent-skills/index.json | application/json |
-| Portfolio Skill | https://enesefetokta.shop/.well-known/agent-skills/portfolio-info/SKILL.md | text/markdown |
-| OpenID Configuration | https://enesefetokta.shop/.well-known/openid-configuration | application/json |
-| OAuth Server Metadata | https://enesefetokta.shop/.well-known/oauth-authorization-server | application/json |
-| OAuth Protected Resource | https://enesefetokta.shop/.well-known/oauth-protected-resource | application/json |
-| robots.txt | https://enesefetokta.shop/robots.txt | text/plain |
+| Sitemap | https://enesefetokta.com/sitemap.xml | application/xml |
+| API Catalog | https://enesefetokta.com/.well-known/api-catalog | application/linkset+json |
+| MCP Server Card | https://enesefetokta.com/.well-known/mcp/server-card.json | application/json |
+| Agent Skills | https://enesefetokta.com/.well-known/agent-skills/index.json | application/json |
+| Portfolio Skill | https://enesefetokta.com/.well-known/agent-skills/portfolio-info/SKILL.md | text/markdown |
+| OpenID Configuration | https://enesefetokta.com/.well-known/openid-configuration | application/json |
+| OAuth Server Metadata | https://enesefetokta.com/.well-known/oauth-authorization-server | application/json |
+| OAuth Protected Resource | https://enesefetokta.com/.well-known/oauth-protected-resource | application/json |
+| robots.txt | https://enesefetokta.com/robots.txt | text/plain |
 
 ---
 
