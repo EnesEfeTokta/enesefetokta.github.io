@@ -92,9 +92,6 @@ function renderBlogCarousel() {
                 <p class="blog-card-excerpt">
                     ${post.excerpt}
                 </p>
-                <div class="skill-tags">
-                    ${post.tags.map(tag => `<span class="skill-tag">${tag}</span>`).join('')}
-                </div>
             </div>
         </a>
     `).join('');

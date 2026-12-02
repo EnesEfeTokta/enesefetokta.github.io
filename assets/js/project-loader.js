@@ -91,7 +91,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 </div>
                 <div class="project-title">${project.title}</div>
                 <p class="project-desc">${project.description}</p>
-                <div class="project-tags">${tagsHtml}</div>
                 <div class="project-card-footer">
                     <span class="project-view-link">View Details <i class="fas fa-arrow-right"></i></span>
                 </div>
